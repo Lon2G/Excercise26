@@ -1,0 +1,12 @@
+// Routing Configuration for Ex26 - Fake Store API Products
+
+// Add this to app-routing.module.ts:
+import { FakeProductComponent } from './fake-product/fake-product.component';
+
+const routes: Routes = [
+  // ... existing routes
+  { path: 'ex26', component: FakeProductComponent }, 
+  // ... other routes
+];
+
+// Note: Make sure to declare FakeProductComponent in app.module.ts
